@@ -1,1 +1,1 @@
-Welcome to the iterable-linq-utility wiki!
+[Official documentation available here](https://amebus.github.io/iterable-linq-utility)
